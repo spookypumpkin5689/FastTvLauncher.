@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.FastTv" parent="@android:style/Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">#FF0A0A0E</item>
+    </style>
+</resources>
